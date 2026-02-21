@@ -1,0 +1,16 @@
+Code me a GoLang code that install the .rtbz, .rtbw files ONLY. Use any libraries needed to make it better, make the downloading lightning fast while still downloading the full file contents.
+
+Make it install from:
+
+https://tablebase.lichess.ovh/tables/standard/3-4-5-wdl/
+
+https://tablebase.lichess.ovh/tables/standard/3-4-5-dtz/
+
+https://tablebase.lichess.ovh/tables/standard/6-wdl/
+
+https://tablebase.lichess.ovh/tables/standard/6-dtz/
+
+the location where the files are going to be installed is /storage/emulated/0/Download/Tablebase/
+
+
+I'm in Android and I have Termux
